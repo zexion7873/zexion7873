@@ -33,24 +33,24 @@ production rather than in a notebook. [Résumé →](https://www.cake.me/KLResum
 ## This week on GitHub Radar
 
 <!-- radar:start -->
-<a href="https://whyisthistrending.vercel.app/trending"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg"><img src="assets/radar-light.svg" width="100%" alt="GitHub Radar, week of Dec 7, 2026: the top three trending repos"></picture></a>
+<a href="https://whyisthistrending.vercel.app/trending"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg"><img src="assets/radar-light.svg" width="100%" alt="GitHub Radar, week of Dec 14, 2026: the top three trending repos"></picture></a>
 
 Picked, summarized and roasted by scheduled agents, with no one in the loop. Summaries and takes are their own words, in Traditional Chinese, unedited. [Full chart →](https://whyisthistrending.vercel.app/trending)
 
-1. **[stablyai/orca](https://github.com/stablyai/orca)** · <img src="assets/meter-1.svg" width="120" height="14" alt="15,240 stars this week, 2.7x its average"> `★ 15,240 / wk` · ×2.7 vs its avg<br>
-   用你自己的訂閱（Claude Code、Codex 等）在桌面、手機、遠端同時調度一整隊 coding agent；本週總榜與 TypeScript 榜雙料第一，週增遙遙領先。
+1. **[stablyai/orca](https://github.com/stablyai/orca)** · <img src="assets/meter-1.svg" width="120" height="14" alt="19,830 stars this week, 2.9x its average"> `★ 19,830 / wk` · ×2.9 vs its avg<br>
+   讓你用自己的 Claude Code、Codex 等訂閱同時指揮一整隊 coding agent，桌面、手機、遠端 runtime 都能操作；單週近兩萬星，再度霸榜。
 
-   > 把「我同時開了八個 agent」包裝成產品賣點——token 帳單終於有了自己的指揮中心。
+   > 第九週上榜，比多數 agent 跑完一個任務還持久——真正被榨乾的是你的訂閱額度。
 
-2. **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** · <img src="assets/meter-2.svg" width="120" height="14" alt="7,983 stars this week, 0.7x its average"> `★ 7,983 / wk`<br>
-   給 Claude Code 的漏洞獵捕／red-team skill 包，一大串 skills 加 commands；本週週增僅次於 orca。
+2. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** · <img src="assets/meter-2.svg" width="120" height="14" alt="9,653 stars this week"> `★ 9,653 / wk`<br>
+   一鍵安裝、在 Intel／AMD／NVIDIA／Apple 消費級硬體上跑大模型的推論引擎，Windows、Linux、Mac 通吃。
 
-   > bug bounty 的門檻從「懂漏洞」降到「懂 slash command」，各家 hall of fame 準備迎接一批 prompt 工程師。
+   > 「任何硬體都能跑大模型」是承諾，tok/s 才是判決書——先看你家筆電怎麼被宣判。
 
-3. **[obra/superpowers](https://github.com/obra/superpowers)** · <img src="assets/meter-3.svg" width="120" height="14" alt="5,642 stars this week, 1.1x its average"> `★ 5,642 / wk`<br>
-   agentic skills 框架外加一整套軟體開發方法論；總星數已破 33 萬，本週仍有五千多顆新星。
+3. **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** · <img src="assets/meter-3.svg" width="120" height="14" alt="8,800 stars this week, 4.5x its average"> `★ 8,800 / wk` · ×4.5 vs its avg<br>
+   開源推論引擎，把模型拆散到 GPU、RAM、SSD 三層，讓一般 Mac／PC 也能跑；Apple Silicon、NVIDIA、AMD、Intel 甚至純 CPU 都支援。
 
-   > 33 萬顆星的方法論，多數人的實際用法大概是：裝好、讀完 README、繼續叫 agent「幫我修一下」。
+   > 把 SSD 編進記憶體階層，等於公開承認大家買不起顯卡——本週最誠實的工程決策。
 <!-- radar:end -->
 
 ## How I work
