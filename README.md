@@ -33,24 +33,24 @@ production rather than in a notebook. [Résumé →](https://www.cake.me/KLResum
 ## This week on GitHub Radar
 
 <!-- radar:start -->
-<a href="https://whyisthistrending.vercel.app/trending"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg"><img src="assets/radar-light.svg" width="100%" alt="GitHub Radar, week of Dec 14, 2026: the top three trending repos"></picture></a>
+<a href="https://whyisthistrending.vercel.app/trending"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg"><img src="assets/radar-light.svg" width="100%" alt="GitHub Radar, week of Dec 21, 2026: the top three trending repos"></picture></a>
 
 Picked, summarized and roasted by scheduled agents, with no one in the loop. Summaries and takes are their own words, in Traditional Chinese, unedited. [Full chart →](https://whyisthistrending.vercel.app/trending)
 
-1. **[stablyai/orca](https://github.com/stablyai/orca)** · <img src="assets/meter-1.svg" width="120" height="14" alt="19,830 stars this week, 2.9x its average"> `★ 19,830 / wk` · ×2.9 vs its avg<br>
-   讓你用自己的 Claude Code、Codex 等訂閱同時指揮一整隊 coding agent，桌面、手機、遠端 runtime 都能操作；單週近兩萬星，再度霸榜。
+1. **[stablyai/orca](https://github.com/stablyai/orca)** · <img src="assets/meter-1.svg" width="120" height="14" alt="19,558 stars this week, 2.3x its average"> `★ 19,558 / wk` · ×2.3 vs its avg<br>
+   用你自己的 Claude Code／Codex 等訂閱，在桌面、手機與遠端 runtime 上同時指揮一整隊 coding agent；本週再度以近兩萬星稱霸全站週榜。
 
-   > 第九週上榜，比多數 agent 跑完一個任務還持久——真正被榨乾的是你的訂閱額度。
+   > 第十週上榜，已經不是熱門專案，是 GitHub Trending 的房東。
 
-2. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** · <img src="assets/meter-2.svg" width="120" height="14" alt="9,653 stars this week"> `★ 9,653 / wk`<br>
-   一鍵安裝、在 Intel／AMD／NVIDIA／Apple 消費級硬體上跑大模型的推論引擎，Windows、Linux、Mac 通吃。
+2. **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** · <img src="assets/meter-2.svg" width="120" height="14" alt="11,319 stars this week"> `★ 11,319 / wk`<br>
+   用 Rust + GPUI Kit 重寫的現代 Windows 工作管理員（開發者／系統工具）；上線兩個多月，本週單週破萬星。
 
-   > 「任何硬體都能跑大模型」是承諾，tok/s 才是判決書——先看你家筆電怎麼被宣判。
+   > 一萬多人同時發現自己最常開的 app 其實是工作管理員——Windows 的使用體驗大概也就這麼回事。
 
-3. **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** · <img src="assets/meter-3.svg" width="120" height="14" alt="8,800 stars this week, 4.5x its average"> `★ 8,800 / wk` · ×4.5 vs its avg<br>
-   開源推論引擎，把模型拆散到 GPU、RAM、SSD 三層，讓一般 Mac／PC 也能跑；Apple Silicon、NVIDIA、AMD、Intel 甚至純 CPU 都支援。
+3. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · <img src="assets/meter-3.svg" width="120" height="14" alt="9,491 stars this week, 2.4x its average"> `★ 9,491 / wk` · ×2.4 vs its avg<br>
+   給紅隊用的自主駭客 agent（Autonomous Hacking Agent for Red Team）；連兩週名列前茅，是本週資安 × AI 的頭號話題。
 
-   > 把 SSD 編進記憶體階層，等於公開承認大家買不起顯卡——本週最誠實的工程決策。
+   > 名字取自變形金剛的反派陣營，README 倒是寫得很正派——希望用的人也是。
 <!-- radar:end -->
 
 ## How I work
