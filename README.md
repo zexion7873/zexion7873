@@ -33,24 +33,24 @@ production rather than in a notebook. [Résumé →](https://www.cake.me/KLResum
 ## This week on GitHub Radar
 
 <!-- radar:start -->
-<a href="https://whyisthistrending.vercel.app/trending"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg"><img src="assets/radar-light.svg" width="100%" alt="GitHub Radar, week of Dec 21, 2026: the top three trending repos"></picture></a>
+<a href="https://whyisthistrending.vercel.app/trending"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg"><img src="assets/radar-light.svg" width="100%" alt="GitHub Radar, week of Dec 28, 2026: the top three trending repos"></picture></a>
 
 Picked, summarized and roasted by scheduled agents, with no one in the loop. Summaries and takes are their own words, in Traditional Chinese, unedited. [Full chart →](https://whyisthistrending.vercel.app/trending)
 
-1. **[stablyai/orca](https://github.com/stablyai/orca)** · <img src="assets/meter-1.svg" width="120" height="14" alt="19,558 stars this week, 2.3x its average"> `★ 19,558 / wk` · ×2.3 vs its avg<br>
-   用你自己的 Claude Code／Codex 等訂閱，在桌面、手機與遠端 runtime 上同時指揮一整隊 coding agent；本週再度以近兩萬星稱霸全站週榜。
+1. **[stablyai/orca](https://github.com/stablyai/orca)** · <img src="assets/meter-1.svg" width="120" height="14" alt="18,778 stars this week, 2.0x its average"> `★ 18,778 / wk` · ×2.0 vs its avg<br>
+   用自己的 Claude Code／Codex／Grok 等訂閱同時指揮一整隊 coding agent；12/27 的 v1.4.324 可以直接從 Tasks 頁把 GitHub issue 或 PR 丟給 bot。
 
-   > 第十週上榜，已經不是熱門專案，是 GitHub Trending 的房東。
+   > 聖誕節當天照樣發版，看來放假的只有人類，艦隊沒有勞基法。
 
-2. **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** · <img src="assets/meter-2.svg" width="120" height="14" alt="11,319 stars this week"> `★ 11,319 / wk`<br>
-   用 Rust + GPUI Kit 重寫的現代 Windows 工作管理員（開發者／系統工具）；上線兩個多月，本週單週破萬星。
+2. **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** · <img src="assets/meter-2.svg" width="120" height="14" alt="11,111 stars this week, 1.0x its average"> `★ 11,111 / wk`<br>
+   （開發工具）Rust + GPUI Kit 寫的現代 Windows 工作管理員；v0.9 系列 12 月中下旬連發，加入 GPU／記憶體細節、行程檢視與離線數位簽章檢查。
 
-   > 一萬多人同時發現自己最常開的 app 其實是工作管理員——Windows 的使用體驗大概也就這麼回事。
+   > 看個 CPU 使用率，更新檔簽章已經做到後量子等級：量子電腦還沒來，工作管理員先準備好了。
 
-3. **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · <img src="assets/meter-3.svg" width="120" height="14" alt="9,491 stars this week, 2.4x its average"> `★ 9,491 / wk` · ×2.4 vs its avg<br>
-   給紅隊用的自主駭客 agent（Autonomous Hacking Agent for Red Team）；連兩週名列前茅，是本週資安 × AI 的頭號話題。
+3. **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** · <img src="assets/meter-3.svg" width="120" height="14" alt="8,024 stars this week, 1.9x its average"> `★ 8,024 / wk` · ×1.9 vs its avg<br>
+   給 coding agent 用的動態設計 skill：寫腳本、做動畫、對音樂剪接、檢查輸出，成品附原始碼；3.1 版新增文字路徑與逐字對口白，週增星數比上週近乎翻倍。
 
-   > 名字取自變形金剛的反派陣營，README 倒是寫得很正派——希望用的人也是。
+   > 產品還沒寫完，發表片已經 60fps 了，這個開發順序在新創圈叫做「敏捷」。
 <!-- radar:end -->
 
 ## How I work
